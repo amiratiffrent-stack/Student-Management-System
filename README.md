@@ -1,5 +1,5 @@
 Student Management System.
-Project Status:Initial.
+Project Status:Developed,save,stage and commit.
 This project manages student records.
 Developed by: TeamG403.
 Feature 1: Search students by ID.
